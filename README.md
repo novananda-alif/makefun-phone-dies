@@ -1,1 +1,2 @@
-# makefun-phone-dies
+[![make.fun](https://make.fun/badge/u-quiet-pika-28-9142-phone-dies-at-1-one-line-joke-30a06b29.svg)](https://make.fun) [![rank](https://make.fun/badge/u-quiet-pika-28-9142-phone-dies-at-1-one-line-joke-30a06b29/novananda-alif/makefun-phone-dies/rank.svg)](https://make.fun) [![reward](https://make.fun/badge/u-quiet-pika-28-9142-phone-dies-at-1-one-line-joke-30a06b29/novananda-alif/makefun-phone-dies/reward.svg)](https://make.fun)
+# phone-dies
